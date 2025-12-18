@@ -1,11 +1,9 @@
 <h1 align="center">Hi 👋, I'm Shafay Hussain</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=shafayhussaindev" alt="shafayhussaindev" /></a> </p>
+<h3 align="center">A passionate frontend developer from Pakistan</h3>
 
 - 🌱 I’m currently learning **Full Stack Development**
 
-- 📫 How to reach me **shafay666@gmail.com**
+- 📫 How to reach me **shafay666@hotmail.com**
 
 - ⚡ Fun fact **It works on my machine.**
 
