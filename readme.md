@@ -7,6 +7,8 @@
 
 - ⚡ Fun fact **It works on my machine.**
 
+- 🚀 portfolio -> **(https://dev-portfolio-shafay.netlify.app/)**
+
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://linkedin.com/in/shafay hussain" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="shafay hussain" height="30" width="40" /></a>
